@@ -107,11 +107,11 @@
 ## <a href="https://github.com/Xav83" target="_blank" rel="noopener noreferrer"><img src="https://github.com/conermurphy/conermurphy/blob/main/github-logo.png" title="GitHub Logo" alt="GitHub Logo" width="20"/></a> Latest Activity on GitHub
 
 <!--START_SECTION:activity-->
-1. ℹ️ Labeled issue [#53](https://github.com/Xav83/chocolatey-packages/issues/53) in [Xav83/chocolatey-packages](https://github.com/Xav83/chocolatey-packages)
-2. ❗ Opened issue [#53](https://github.com/Xav83/chocolatey-packages/issues/53) in [Xav83/chocolatey-packages](https://github.com/Xav83/chocolatey-packages)
-3. ℹ️ Labeled issue [#52](https://github.com/Xav83/chocolatey-packages/issues/52) in [Xav83/chocolatey-packages](https://github.com/Xav83/chocolatey-packages)
-4. ❗ Opened issue [#52](https://github.com/Xav83/chocolatey-packages/issues/52) in [Xav83/chocolatey-packages](https://github.com/Xav83/chocolatey-packages)
-5. ℹ️ Labeled issue [#51](https://github.com/Xav83/chocolatey-packages/issues/51) in [Xav83/chocolatey-packages](https://github.com/Xav83/chocolatey-packages)
+1. ❗ Opened issue [#55](https://github.com/Xav83/chocolatey-packages/issues/55) in [Xav83/chocolatey-packages](https://github.com/Xav83/chocolatey-packages)
+2. ℹ️ Labeled issue [#55](https://github.com/Xav83/chocolatey-packages/issues/55) in [Xav83/chocolatey-packages](https://github.com/Xav83/chocolatey-packages)
+3. ℹ️ Labeled issue [#54](https://github.com/Xav83/chocolatey-packages/issues/54) in [Xav83/chocolatey-packages](https://github.com/Xav83/chocolatey-packages)
+4. ❗ Opened issue [#54](https://github.com/Xav83/chocolatey-packages/issues/54) in [Xav83/chocolatey-packages](https://github.com/Xav83/chocolatey-packages)
+5. ℹ️ Labeled issue [#53](https://github.com/Xav83/chocolatey-packages/issues/53) in [Xav83/chocolatey-packages](https://github.com/Xav83/chocolatey-packages)
 <!--END_SECTION:activity-->
 
 <!--
