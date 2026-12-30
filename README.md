@@ -107,11 +107,11 @@
 ## <a href="https://github.com/Xav83" target="_blank" rel="noopener noreferrer"><img src="https://github.com/conermurphy/conermurphy/blob/main/github-logo.png" title="GitHub Logo" alt="GitHub Logo" width="20"/></a> Latest Activity on GitHub
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#57](https://github.com/Xav83/chocolatey-packages/issues/57#issuecomment-8205554618) in [Xav83/chocolatey-packages](https://github.com/Xav83/chocolatey-packages)
-2. 🗣 Commented on [#57](https://github.com/Xav83/chocolatey-packages/issues/57#issuecomment-8205393947) in [Xav83/chocolatey-packages](https://github.com/Xav83/chocolatey-packages)
-3. 🗣 Commented on [#57](https://github.com/Xav83/chocolatey-packages/issues/57#issuecomment-8201918514) in [Xav83/chocolatey-packages](https://github.com/Xav83/chocolatey-packages)
-4. 🗣 Commented on [#65](https://github.com/Xav83/chocolatey-packages/issues/65#issuecomment-8170783394) in [Xav83/chocolatey-packages](https://github.com/Xav83/chocolatey-packages)
-5. 🔒 Closed issue [#65](https://github.com/Xav83/chocolatey-packages/issues/65) in [Xav83/chocolatey-packages](https://github.com/Xav83/chocolatey-packages)
+1. 🗣 Commented on [#57](https://github.com/Xav83/chocolatey-packages/issues/57#issuecomment-8218412018) in [Xav83/chocolatey-packages](https://github.com/Xav83/chocolatey-packages)
+2. 🗣 Commented on [#57](https://github.com/Xav83/chocolatey-packages/issues/57#issuecomment-8217998021) in [Xav83/chocolatey-packages](https://github.com/Xav83/chocolatey-packages)
+3. 🗣 Commented on [#57](https://github.com/Xav83/chocolatey-packages/issues/57#issuecomment-8217896581) in [Xav83/chocolatey-packages](https://github.com/Xav83/chocolatey-packages)
+4. 🗣 Commented on [#57](https://github.com/Xav83/chocolatey-packages/issues/57#issuecomment-8205554618) in [Xav83/chocolatey-packages](https://github.com/Xav83/chocolatey-packages)
+5. 🗣 Commented on [#57](https://github.com/Xav83/chocolatey-packages/issues/57#issuecomment-8205393947) in [Xav83/chocolatey-packages](https://github.com/Xav83/chocolatey-packages)
 <!--END_SECTION:activity-->
 
 <!--
